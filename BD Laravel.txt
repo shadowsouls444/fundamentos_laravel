@@ -1,0 +1,33 @@
+**PARA CONECTARLO CON Laravel
+
+1# 
+
+por el archivo .env:
+
+DB_CONNECTION=mysql
+# DB_HOST=127.0.0.1
+# DB_PORT=3306
+# DB_DATABASE=laravel11
+# DB_USERNAME=root
+# DB_PASSWORD=
+
+cambiamos los parametros
+
+2# 
+
+Corremos las migraciones (es la forma en la que nosotros conectamos directamente toda la aplicacion directamente con la base de datos)
+
+en database/migrations --> son estructuras de tablas que se van a crear directamente en la tabla directamente en la BD
+
+en la terminal y/o cmd: php artisan migrate
+
+**Para interactuar con la BD:
+
+Ejecutamos en la terminal: php artisan make:model nombre_tabla -m
+
+En la carpeta database/migrations definimos la schema de nuestra tabla
+
+Ejecutamos en la terminal: php artisan migrate --> sirve para actualizar la estructura de nuestra tabla en la BD
+
+
+

@@ -1,0 +1,3 @@
+primero creamos un middleware ejecutando el comando en la terminal y/o CMD:
+
+php artisan make:middleware nombre_middleware

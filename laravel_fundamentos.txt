@@ -1,0 +1,28 @@
+--> para crear proyecto: composer create-project laravel/laravel project_laravel
+
+--> Para correr el servidor de PHP: php artisan serve
+
+** Laravel es MVC ya tiene las carpetas estructurados en MVC
+
+// Carpetas de laravel
+
+--> app {
+    Controllers (Es donde van estar los middleware y las rutas),
+    Models (Donde interactuan con la BD),
+    Providers (Para definir los servicios de laravel)
+}
+
+--> bootstrap (para la parte de cache, autenticacion y servicios, necesario para la inicializacion del framework)
+
+--> config (para configurar la aplicacion, eg: BD, servicios, autenticacion, etc)
+
+--> database (sirve para gestionar la estructura, pruebas y llenado inicial de la base de datos de la aplicación. Contiene subcarpetas clave: migrations (estructura de tablas), seeders (datos iniciales/prueba) y factories (generación de datos falsos para pruebas), organizando todo el esquema de datos en el control de versiones)
+
+--> public (es la raiz publica de la aplicacion, para almacenar archivos, imagenes publicos)
+
+--> resources (vistas)
+
+--> routes(contiene el archivo de rutas o rutas de acceso)
+
+--> vendor (donde almacena todas las dependencias y archivos de laravel)
+

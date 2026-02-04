@@ -1,0 +1,12 @@
+en la carpeta routes por views
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+para que se sepa que es una vista se tiene que colocar en este formato el archivo
+
+welcome.blade.php
+register.blade.php
+
+

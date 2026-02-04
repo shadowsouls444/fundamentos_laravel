@@ -1,0 +1,3 @@
+para crear un controlador seguimos el siguiente comando:
+
+php artisan make:controller nombre_controlador
